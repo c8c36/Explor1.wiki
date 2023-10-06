@@ -26,10 +26,11 @@ Temp files:
 
 Folders structure:
 * training data folder must contain sub-folders for each class, and each sub-folder must contain pictures specific for that class.<br>
-Don't forget to specify the pathing to it in config.ini, copy over the path to the folder to the training_data_path field
+Don't forget to specify the pathing to it in config.ini, copy over the path to the folder to the training_data_path field.
 * test data folder must contain sub-folders for each class, and each sub-folder must contain pictures specific for that class.<br>
-Don't forget to specify the pathing to it in config.ini, copy over the path to the folder to the test_data_path field
-* inference folder should contain pictures to test
+Don't forget to specify the pathing to it in config.ini, copy over the path to the folder to the test_data_path field.
+* inference folder should contain pictures to actually use outside of training and testing.<br>
+Don't forget to specify the pathing to it in config.ini, copy over the path to the folder to the inference_data_path field.
 ## "Hello World"
 ***
 ## Bringing your own data
