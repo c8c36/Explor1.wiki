@@ -34,7 +34,7 @@ Don't forget to specify the pathing to it in config.ini, copy over the path to t
 ## "Hello World"
 Run `python main.py`<br>
 This will run the model on provided example_inference data using the pretrained weights.<br>
-Output will show up in the inference_output folder, where each picture will be labelled with the class that neural network picked.
+Output will show up in the console, where there will be path to the picture and the prediction.<br>
 ***
 ## Bringing your own data
 To bring your own data you must follow the strict rules outlined in the folders structure section above.<br>
