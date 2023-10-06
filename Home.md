@@ -7,7 +7,6 @@ Quick summary: this project is a neural network with simple classificator with a
 2. "Hello World"
 3. Bringing your own data
 4. Digging deeper
-<br>
 ## File structure
 ***
 Before using the model.<br>
