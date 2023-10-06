@@ -8,10 +8,22 @@ The architecture of the model implemented in this project was taken from the pap
 Making artificial neural network is a 3 step process:
 1. Set up data pipe line (training and testing).
 2. Construct, and initialize neural network of choice.
-3. Train the neural on provided network.
+3. Train artificial neural network on provided data.
 ## Data pipe line
 * Dataset. <br><br>
 Data is hidden behind [torch.utils.data.Dataset](https://pytorch.org/docs/stable/data.html#torch.utils.data.Dataset) abstract class, which behaves like a list `__len__` and `__getitem__` are implemented. Therefore, as long as you have something that behaves like a list and gives data, you should be fine to use it in DataLoader (though the Dataset class is the preferred way).<br><br>
 * DataLoader.<br><br>
 Pytorch library provides a very convenient way to sample the data into batches. [torch.utils.data.DataLoader](https://pytorch.org/docs/stable/data.html#torch.utils.data.DataLoader) class it is. It has all kinds of parameters, and ways to extend the sampling process. See the Pytorch docs <br>
+See `utils.py` the FolderDataset class for an example of a custom dataset.
 ***
+## Constructing a neural network
+Constructing a neural network is an intricate process, where the smallest error/bug breaks the whole neural network. Unlike ordinary computer programs, an artificial neural network is actually a sequence of mathematical operations, so error/bug can be very well hidden. <br>
+The Pytorch library provides all the necessary tools to construct a neural network with the [torch.nn](https://pytorch.org/docs/stable/nn.html) module, and debug the artificial neural network. 
+<br><br>See [docs](https://pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html) for more elaborate exploration, and `model.py` for specifics. <br>
+***
+## Training a neural network
+* Training. <br>
+Training an artificial neural network is an optimization task, where the parameters (weights) of the neural network are optimized based on the loss function that measures by how much the neural network is far from the truth. The value from loss function is "backpropagated" using mathematical differentiation, which measures how much each weight contributed to the wrongness of the output, afterwards the gradient descent is applied to move all weights closer to the truth.<br>
+Pytorch provides special [differentiation engine](https://pytorch.org/docs/stable/autograd.html) ([guide](https://pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html)), [optimization algorithms](https://pytorch.org/docs/stable/optim.html#algorithms), and [loss functions](https://pytorch.org/docs/stable/nn.html#loss-functions).
+* Testing. <br>
+Testing an artificial neural network only requires a separate patch of data that the model has not seen yet, so it can be tested for robustness. Testing only needs the loss function.
