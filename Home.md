@@ -52,5 +52,5 @@ You have to verify:
 Did you know that this exploration project is actually about Pytorch?<br>
 Pytorch is a powerful deep learning library that provides one with necessary mathematical operations, a lot of simple neural network layers, automatic differentiation engine, and all of this with Pythonic syntax.<br>
 The Pytorch library itself is actually just C++ under the trunk... I am afraid I can not say much more without going into ton of details.
-- See model.py, and train_model.py for more details.<br>
+- See Exploring Pytorch for more details.<br>
 ***
