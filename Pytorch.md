@@ -27,4 +27,5 @@ Training an artificial neural network is in it is base an optimization task, whe
 Pytorch provides very powerful dynamic [differentiation engine](https://pytorch.org/docs/stable/autograd.html) ([guide](https://pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html)), [optimization algorithms](https://pytorch.org/docs/stable/optim.html#algorithms), and [loss functions](https://pytorch.org/docs/stable/nn.html#loss-functions).
 * Testing. <br>
 Testing an artificial neural network only requires a separate patch of data that the model has not seen yet, so it can be tested for robustness. Testing only needs the loss function.<br><br>
+***
 There is so much more to say, but I want to keep this from turning into an essay.
